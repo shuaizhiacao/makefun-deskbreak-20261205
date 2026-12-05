@@ -2,9 +2,9 @@
 """Write the seven-day desk-break plan to /output/entry.txt."""
 
 ENTRY = (
-    "D1 neck rolls 60s; D2 stand+water; D3 20 squats; "
-    "D4 walk one song; D5 stretch wrists; D6 stairs once; "
-    "D7 eyes-20-20-20 — same alarm daily."
+    "Same daily alarm. D1 neck rolls 60s; D2 stand+sip water; "
+    "D3 20 chair squats; D4 walk one song; D5 stretch both wrists; "
+    "D6 one stair flight; D7 20-20-20 eye break."
 )
 
 
